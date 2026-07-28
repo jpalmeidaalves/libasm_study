@@ -1,0 +1,15 @@
+This file lists usefull shell commands to study assembly language and visualize assembly programs
+
+xxd -c16 -g1 -s4096 -l48 file_name
+hexdump
+-c16: Displays 16 columns (bytes) of data per line.
+-g1: Groups the bytes into 1-byte chunks.
+-s4096: Seeks to an offset of 4096 bytes (4 KB) before starting to read.
+-l48: Sets the length to 48 bytes.
+
+x /48c 0x402000
+inside GDB
+x: The examine command.
+/: Introduces the formatting options.
+48: The count. It tells GDB to display 48 units of data.
+c: The format. This tells GDB to display the data as characters (ASCII).
